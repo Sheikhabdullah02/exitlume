@@ -11,8 +11,6 @@ A Tableau dashboard that shows where a company is losing staff. It covers 1,455 
 - **New staff leave first.** Of people with under two years at the company, 37.7% left. After ten years it is 13.0%.
 - **A poor relationship with a manager shows.** Staff who gave their manager the lowest score left at 36.4%. At every higher score it was 17% or less.
 
-These are patterns, not proven causes. Some groups are small: only 63 people work in Human Resources and 95 are under 30.
-
 ## Cleaning the data
 
 The workbook fixes problems with calculated fields, so the source file stays untouched:
@@ -26,3 +24,9 @@ Every rate in the picture was recalculated separately in Python and matches.
 ## Open it
 
 `exitlume.twb` opens in Tableau Desktop 2026.3 or later. The staff data is not included, so Tableau will ask for `employeeSV.xlsx`. Without it you can see how the charts and calculations are built, but not the numbers.
+
+## Limits
+
+- These are patterns, not proven causes.
+- Some groups are small: only 63 people work in Human Resources and 95 are under 30.
+- It covers one company and one year, so it cannot show a trend.
