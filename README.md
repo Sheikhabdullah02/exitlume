@@ -1,4 +1,4 @@
-# Exitlume
+# Exitlume: an employee attrition dashboard in Tableau
 
 A Tableau dashboard that shows where a company is losing staff. It covers 1,455 employees over one year, of whom 281 left: **19.3%**.
 
