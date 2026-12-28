@@ -30,3 +30,7 @@ Every rate in the picture was recalculated separately in Python and matches.
 - These are patterns, not proven causes.
 - Some groups are small: only 63 people work in Human Resources and 95 are under 30.
 - It covers one company and one year, so it cannot show a trend.
+
+## Data source
+
+The origin and licence of the staff file are not confirmed, which is why it is not in this repository.
